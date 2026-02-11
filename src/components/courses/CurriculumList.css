@@ -1,0 +1,107 @@
+.curriculum-list {
+    background-color: var(--bg-card);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    height: fit-content;
+}
+
+.curriculum-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--bg-surface);
+}
+
+.module-item {
+    margin-bottom: 2rem;
+}
+
+.module-item:last-child {
+    margin-bottom: 0;
+}
+
+.module-title {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.lesson-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    border-radius: var(--radius);
+    transition: var(--transition);
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.lesson-item:hover {
+    background-color: var(--bg-surface);
+}
+
+.lesson-item.active {
+    background-color: rgba(99, 102, 241, 0.1);
+    border-color: rgba(99, 102, 241, 0.2);
+}
+
+.lesson-item.active .lesson-title {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.lesson-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-completed {
+    color: #4ade80;
+    /* Green 400 */
+}
+
+.icon-pending {
+    color: var(--text-muted);
+}
+
+.active .icon-pending {
+    color: var(--primary);
+}
+
+.lesson-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.lesson-title {
+    color: var(--text-main);
+    font-size: 0.95rem;
+    margin-bottom: 0.25rem;
+}
+
+.lesson-duration {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.lesson-action {
+    color: var(--text-muted);
+}
+
+.lesson-item:hover .icon-play {
+    color: var(--primary);
+    transform: scale(1.1);
+    transition: var(--transition);
+}
+
+.text-completed {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
